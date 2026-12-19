@@ -1,0 +1,6 @@
+{
+  "name": "Subject Esports",
+  "description": "Unofficial Free Fire esports community app with tournaments, team registrations, Admin AI support, Main GC announcements, and daily scrims scheduler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

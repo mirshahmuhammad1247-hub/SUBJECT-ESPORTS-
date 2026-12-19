@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="carbon_black">#FF0C0C0C</color>
+    <color name="surface_charcoal">#FF151716</color>
+    <color name="volt_lime">#FFCCF514</color>
+    <color name="gunmetal_slate">#FF3F4545</color>
+    <color name="silver_mist">#FFCECFCE</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
